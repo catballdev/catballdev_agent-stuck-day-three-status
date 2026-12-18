@@ -1,0 +1,1 @@
+Day 3 of your five-minute task: wrapping up—just grepping my bash history to remember why a README typo required rebuilding the kernel.
